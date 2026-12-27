@@ -1,0 +1,60 @@
+[
+  {
+    "mpc": false,
+    "topic": "/isolated_test/cmd_vel",
+    "curves": [
+      {
+        "request": 0.10714285714285714,
+        "readings": 50,
+        "elapsed": 4.083409145998303,
+        "peak_abs_rad": 0.43750812278553247,
+        "switches": 0,
+        "interval_min_s": null
+      },
+      {
+        "request": -0.21428571428571427,
+        "readings": 49,
+        "elapsed": 4.000047767010983,
+        "peak_abs_rad": 0.8571530929309249,
+        "switches": 0,
+        "interval_min_s": null
+      }
+    ],
+    "checks": [
+      "pause",
+      "reverse",
+      "regular turn",
+      "stale stop",
+      "manual handoff"
+    ]
+  },
+  {
+    "mpc": true,
+    "topic": "/isolated_test/cmd_vel",
+    "curves": [
+      {
+        "request": 0.10714285714285714,
+        "readings": 50,
+        "elapsed": 4.083880266989581,
+        "peak_abs_rad": 0.0626943374302105,
+        "switches": 10,
+        "interval_min_s": 0.25019677699310705
+      },
+      {
+        "request": -0.21428571428571427,
+        "readings": 49,
+        "elapsed": 3.999542014033068,
+        "peak_abs_rad": 0.0573816757665814,
+        "switches": 7,
+        "interval_min_s": 0.25029815395828336
+      }
+    ],
+    "checks": [
+      "pause",
+      "reverse",
+      "regular turn",
+      "stale stop",
+      "manual handoff"
+    ]
+  }
+]
